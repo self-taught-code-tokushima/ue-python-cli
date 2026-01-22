@@ -5,7 +5,11 @@ CLI tool for executing Python code in Unreal Engine.
 ## Installation
 
 ```bash
-pip install ue-python-cli
+# direct execution
+uvx --from git+https://github.com/self-taught-code-tokushima/ue-python-cli %tool_name%
+
+# install as uv tool
+uv tool install git+https://github.com/self-taught-code-tokushima/ue-python-cli
 ```
 
 ## Requirements
